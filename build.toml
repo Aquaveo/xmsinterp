@@ -3,8 +3,8 @@ description = "Interpolation library for XMS products"
 ci_type = "github"
 
 xms_dependencies = [
-    { name = "xmscore", version = "7.0.13" },
-    { name = "xmsgrid", version = "9.1.1" },
+    { name = "xmscore", version = "7.1.0" },
+    { name = "xmsgrid", version = "9.1.3" },
 ]
 
 python_namespaced_dir = "interp"
@@ -72,3 +72,4 @@ pybind_headers = [
 python_versions = ["3.10", "3.13", "3.14"]
 mac_python_versions = ["3.13", "3.14"]
 linux_python_versions = ["3.13", "3.14"]
+windows_wheel_repair = true
