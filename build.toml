@@ -70,6 +70,6 @@ pybind_headers = [
 
 [ci]
 python_versions = ["3.10", "3.13", "3.14"]
-mac_python_versions = ["3.13", "3.14"]
+mac_python_versions = ["3.14"]
 linux_python_versions = ["3.13", "3.14"]
 windows_wheel_repair = true
